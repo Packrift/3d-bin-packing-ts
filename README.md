@@ -1,5 +1,7 @@
 # 3D Container Packing in TypeScript
 
+[![npm version](https://img.shields.io/npm/v/3d-bin-packing-ts.svg)](https://www.npmjs.com/package/3d-bin-packing-ts)
+
 This is a TypeScript port of the [3DContainerPacking C# library by davidmchapman](https://github.com/davidmchapman/3DContainerPacking).
 
 It contains an implementation of the EB-AFIT algorithm, a heuristic approach designed to solve the three-dimensional pallet-packing problem, also known as 3D bin packing. It was developed by Erhan Baltacıoğlu (EB) at the U.S. Air Force Institute of Technology (AFIT) as part of his master's thesis in 2001, and later described in a paper co-authored with James T. Moore and Raymond R. Hill Jr. in 2006. If you want to learn more about the algorithm and its' history, visit reference implementation repository: https://github.com/wknechtel/3d-bin-pack.
@@ -11,6 +13,8 @@ This TypeScript port includes all the original functionality plus a new packIncr
 - Pack items into containers with optimal space utilization.
 - Incremental packing to distribute items across multiple containers of the same size.
 - TypeScript support with full type definitions.
+
+Check out the [examples](./examples) folder for runnable code samples.
 
 ## Usage
 

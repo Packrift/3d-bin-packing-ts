@@ -1,0 +1,18 @@
+{
+  "name": "3d-bin-packing-examples",
+  "version": "1.0.0",
+  "description": "Examples for 3d-bin-packing-ts",
+  "private": true,
+  "scripts": {
+    "basic": "ts-node basic-usage.ts",
+    "multiple": "ts-node multiple-containers.ts",
+    "incremental": "ts-node incremental-packing.ts"
+  },
+  "dependencies": {
+    "3d-bin-packing-ts": "latest"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.1",
+    "typescript": "^5.0.0"
+  }
+}
