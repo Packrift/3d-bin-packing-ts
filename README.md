@@ -23,7 +23,7 @@ npm install 3d-bin-packing-ts
 ### Basic Usage
 
 ```typescript
-import { Container, Item, PackingService, PackingAlgorithmType } from '3d-bin-packing';
+import { Container, Item, PackingService, PackingAlgorithmType } from '3d-bin-packing-ts';
 
 // Create a container
 const container = new Container('container1', 100, 100, 100);
@@ -53,7 +53,7 @@ console.log('Unpacked items:', unpackedItems);
 ### Packing Multiple Containers
 
 ```typescript
-import { Container, Item, PackingService } from '3d-bin-packing';
+import { Container, Item, PackingService } from '3d-bin-packing-ts';
 
 // Create multiple containers
 const containers = [
@@ -83,7 +83,7 @@ results.forEach(result => {
 ### Incremental Packing
 
 ```typescript
-import { Item, PackingService } from '3d-bin-packing';
+import { Item, PackingService } from '3d-bin-packing-ts';
 
 // Create items to pack
 const items = [
