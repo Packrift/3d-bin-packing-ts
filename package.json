@@ -1,21 +1,31 @@
 {
-  "name": "3d-bin-packing",
-  "version": "0.0.1",
-  "description": "",
+  "name": "3d-bin-packing-ts",
+  "version": "1.0.0",
+  "description": "A TypeScript implementation of the EB AFIT algorithm for 3D container packing",
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",
   "types": "./dist/index.d.ts",
   "scripts": {
-    "build": "tsup"
+    "build": "tsup",
+    "prepublishOnly": "npm run build",
+    "test": "echo \"No tests specified\""
   },
   "keywords": [
     "3d",
     "bin",
     "packing",
-    "algorithm"
+    "algorithm",
+    "container",
+    "packing",
+    "eb-afit",
+    "optimization"
   ],
   "author": "taherjerbi",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/taherjerbi/3d-bin-packing-ts"
+  },
   "devDependencies": {
     "@eslint/js": "^9.35.0",
     "eslint": "^9.35.0",

@@ -1,4 +1,5 @@
 import { v4 as uuidv4 } from "uuid";
+
 /**
  * This is a Typescript implementation of the EB AFIT algorithm for 3D container packing.
  *
@@ -1085,12 +1086,6 @@ export class EB_AFIT implements IPackingAlgorithm {
     }
 
     this.packingBest = true;
-
-    //Print("BEST SOLUTION FOUND AT ITERATION                      :", bestIteration, "OF VARIANT", bestVariant);
-    //Print("TOTAL ITEMS TO PACK                                   :", itemsToPackCount);
-    //Print("TOTAL VOLUME OF ALL ITEMS                             :", totalItemVolume);
-    //Print("WHILE CONTAINER ORIENTATION X - Y - Z                 :", px, py, pz);
-
     this.layers = [];
     this.layers.push(new Layer(0, -1));
     this.listCanditLayers();
