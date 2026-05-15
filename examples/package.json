@@ -6,7 +6,8 @@
   "scripts": {
     "basic": "ts-node basic-usage.ts",
     "multiple": "ts-node multiple-containers.ts",
-    "incremental": "ts-node incremental-packing.ts"
+    "incremental": "ts-node incremental-packing.ts",
+    "packrift-ecommerce": "ts-node packrift-ecommerce-cartons.ts"
   },
   "dependencies": {
     "3d-bin-packing-ts": "latest"
